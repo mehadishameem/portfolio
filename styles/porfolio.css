@@ -1,0 +1,55 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+/* shared style */
+
+.logo h2{
+    font-size: 45px;
+}
+.color-orange{
+    color:#FD6E0A ;
+}
+.btn{
+    background-color: #FD6E0A;
+    border: none;
+    padding: 18px 35px;
+    border-radius: 5px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+.open-sans-font {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+header{
+    background-color: #FFF8F3;
+    padding-top: 50px;
+}
+nav{
+    width: 71%;
+    max-width: 1140px;
+    /* border: 1px solid black; */
+    margin: 0px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navlink ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 51px;
+
+}
+.navlink a{
+    text-decoration: none;
+    font-size: 20px;
+    color: #474747;
+}
+
+
